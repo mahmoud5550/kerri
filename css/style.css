@@ -1,0 +1,251 @@
+* {
+  font-family: "Nunito Sans", sans-serif;
+}
+
+:root {
+  --main-color: #e65f78;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 85%;
+}
+
+.main-text {
+  color: #e65f78;
+}
+
+/* header ------------------------*/
+
+header {
+  background-image: linear-gradient(#000000b3), url(../images/header-bg.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+header h1 {
+  font-size: 54px;
+  line-height: 65px;
+  font-weight: 700;
+}
+
+/* header h1::after {
+  content: "";
+   animation: typing-sequence 8s   infinite;
+    white-space: nowrap;
+    font-weight: bold;
+     
+} */
+
+.headerp {
+  width: 550px;
+}
+
+header button:hover {
+  color: #000 !important;
+  background-color: #fff !important;
+}
+
+.setting {
+  top: 30%;
+
+  background-color: RGB(43, 36, 36);
+}
+
+header .dot {
+  width: 40px;
+  height: 60px;
+  position: relative;
+  bottom: -140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+header .dot::after {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 10px;
+  background-color: #fff;
+  bottom: 15px;
+}
+
+/* navbar ---------------*/
+
+.navbar-nav .nav-link.active {
+  color: #e65f78;
+}
+
+nav ul li a:hover {
+  color: #e65f78 !important;
+}
+
+/* about=============== */
+
+.about .icons i {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #ccc;
+  transition: all 300ms;
+}
+
+.about .icons i:hover {
+  color: #e65f78;
+  border-color: #e65f78;
+}
+
+/* client ======== */
+.title h2 {
+  font-size: 32px;
+  font-weight: 500;
+}
+.title p {
+  width: 500px;
+  margin: auto;
+  color: #848181;
+}
+
+.client img {
+  width: 80px;
+  height: 80px;
+}
+
+.client .carousel-indicators [data-bs-target] {
+  background-color: #e65f78;
+  width: 45px;
+  height: 10px;
+  border-radius: 13px;
+  margin-bottom: -70px;
+}
+
+/* Services------------------ */
+
+.Services .layer {
+  background-color: rgb(0, 0, 0, 0.75);
+  opacity: 0;
+  transition: all 300ms;
+}
+
+.Services .inner:hover .layer {
+  opacity: 1;
+}
+
+.Services .inner .content {
+  transform: translateY(-50%);
+  transition: all 300ms;
+}
+
+.Services .inner:hover .content {
+  top: 50% !important;
+}
+
+.Services .inner img {
+  transition: all 300ms;
+}
+
+.Services .inner:hover img {
+  transform: scale(1.2);
+}
+
+.Services .nav-pills .nav-link.active {
+  background-color: var(--main-color);
+  color: #fff;
+}
+
+.Services .nav-pills .nav-link {
+  color: black;
+}
+
+/* contact============== */
+
+.contact textarea {
+  resize: none;
+}
+
+.contact input:focus {
+  border-color: var(--main-color) !important;
+  box-shadow: 0 0 3px #ff5a5f75;
+}
+
+
+
+
+footer {
+  background-color: #242424;
+}
+footer i {
+  width: 50px;
+  height: 50px;
+  background-color: #343434;
+  color: #6C757D;
+}
+/* =========================== */
+
+
+
+
+@keyframes typing-sequence {
+
+    /* كتابة Mahmoud */
+    0% {content: ""; }
+    5% {content: "M"; }
+    10% {content: "Ma"; }
+    15% {content: "Mah"; }
+    20% {content: "Mahm"; }
+    25% {content: "Mahmo"; }
+    30% {content: "Mahmou"; }
+    35% {content: "Mahmoud"; }
+
+    /* مسح Mahmoud */
+    40% {content: "Mahmou"; }
+    45% {content: "Mahmo"; }
+    50% {content: "Mahm"; }
+    53% {content: "Mah"; }
+    56% {content: "Ma"; }
+    59% {content: "M"; }
+    60% {content: ""; }
+
+    /* كتابة A Web Developer Full-stack */
+    65% {content: "A"; }
+    68% {content: "A W"; }
+    70% {content: "A We"; }
+    72% {content: "A Web"; }
+    75% {content: "A Web D"; }
+    77% {content: "A Web De"; }
+    79% {content: "A Web Dev"; }
+    81% {content: "A Web Deve"; }
+    83% {content: "A Web Develo"; }
+    85% {content: "A Web Develop"; }
+    88% {content: "A Web Developer"; }
+    90% {content: "A Web Developer F"; }
+    92% {content: "A Web Developer Fu"; }
+    94% {content: "A Web Developer Ful"; }
+    96% {content: "A Web Developer Full"; }
+    98% {content: "A Web Developer Full-"; }
+    100% {content: "A Web Developer Full-stack"; }
+}
+
+
+@keyframes cursorBlink {
+    0% {border-color: transparent;}
+    50% {border-color: #fff;}
+    100% {border-color: transparent;}
+}
+
+#typing {
+    color: #fff;
+    font-weight: bold;
+    white-space: nowrap;
+    border-right: 1px solid #fff;
+    padding-right: 5px;
+    font-size: 55px;
+    animation: cursorBlink 1.5s infinite;
+
+    /* الحل الأساسي للمشكلة */
+    min-height: 65px; /* غيّر الرقم حسب حجم الخط */
+    display: inline-block;
+}
